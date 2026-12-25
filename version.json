@@ -1,0 +1,12 @@
+{
+  "versionCode": 20,
+  "versionName": "4.3",
+  "apk": "https://raw.githubusercontent.com/Morichek/drivesound-ai-releases/main/apk/DriveSoundAI-4.3.apk",
+  "sha256": "99dea0c2e01079a1eefb4dd9061edb0e4b8bf13ba66bc9563056802888713300",
+  "notes": {
+    "ru": "Программа сама сообщает о новых версиях: значок справа вверху. Обновление ставится прямо из программы.",
+    "en": "The app now tells you about new versions with a badge at the top right and installs them itself.",
+    "uk": "Програма сама повідомляє про нові версії: значок праворуч угорі. Оновлення встановлюється просто з програми.",
+    "he": "האפליקציה מודיעה בעצמה על גרסאות חדשות בסמל למעלה, והעדכון מותקן ישירות ממנה."
+  }
+}
