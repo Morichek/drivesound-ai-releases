@@ -1,12 +1,12 @@
 {
-  "versionCode": 20,
-  "versionName": "4.3",
-  "apk": "https://raw.githubusercontent.com/Morichek/drivesound-ai-releases/main/apk/DriveSoundAI-4.3.apk",
-  "sha256": "99dea0c2e01079a1eefb4dd9061edb0e4b8bf13ba66bc9563056802888713300",
+  "versionCode": 21,
+  "versionName": "4.4",
+  "apk": "https://raw.githubusercontent.com/Morichek/drivesound-ai-releases/main/apk/DriveSoundAI-4.4.apk",
+  "sha256": "93f44752a7aab081c7b254f52d79924cf395ba8489de409bbaa9d7a78cbfdde4",
   "notes": {
-    "ru": "Программа сама сообщает о новых версиях: значок справа вверху. Обновление ставится прямо из программы.",
-    "en": "The app now tells you about new versions with a badge at the top right and installs them itself.",
-    "uk": "Програма сама повідомляє про нові версії: значок праворуч угорі. Оновлення встановлюється просто з програми.",
-    "he": "האפליקציה מודיעה בעצמה על גרסאות חדשות בסמל למעלה, והעדכון מותקן ישירות ממנה."
+    "ru": "Микрофон в звонках: эхо не возвращается во время разговора, меньше обрывов, громкость голоса ровнее в движении. Новый звук включится после перезапуска магнитолы.",
+    "en": "Call microphone: echo no longer returns during a call, fewer dropouts, steadier voice level while driving. The new sound starts after the head unit restarts.",
+    "uk": "Мікрофон у дзвінках: луна не повертається під час розмови, менше обривів, рівніша гучність голосу в русі. Новий звук увімкнеться після перезапуску магнітоли.",
+    "he": "מיקרופון בשיחות: ההד לא חוזר במהלך השיחה, פחות קטיעות ועוצמת קול אחידה יותר בנסיעה. הצליל החדש יפעל אחרי הפעלה מחדש של היחידה."
   }
 }
